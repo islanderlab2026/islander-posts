@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-11-30 11:43",
+ "generatedAt": "2026-11-30 22:30",
  "note": "views48＝發後 48 小時快照（ageH 為實際小時數）；slot：11/16 起依 6 個測試時段（2／6／10／14／18／22 點）取最近者，之前依 12／18／21／23 點；vsPred＝實際÷預測級距中點",
  "main": {
-  "n48": 29,
+  "n48": 30,
   "late48": 0,
   "pending": [
    {
@@ -17,7 +17,7 @@
     "weekday": "日",
     "slot": "12點",
     "check": "ok",
-    "ageH": 527.1,
+    "ageH": 537.9,
     "gone": true,
     "diag": {
      "day": "2026-11-30",
@@ -40,7 +40,7 @@
     "weekday": "五",
     "slot": "21點",
     "check": "unknown",
-    "ageH": 565.8,
+    "ageH": 576.6,
     "gone": true,
     "diag": {
      "day": "2026-11-30",
@@ -63,7 +63,7 @@
     "weekday": "四",
     "slot": "18點",
     "check": "ok",
-    "ageH": 592.9,
+    "ageH": 603.7,
     "gone": true,
     "diag": {
      "day": "2026-11-30",
@@ -86,7 +86,7 @@
     "weekday": "一",
     "slot": "12點",
     "check": "ok",
-    "ageH": 503.0,
+    "ageH": 513.7,
     "gone": true,
     "diag": {
      "day": "2026-11-30",
@@ -109,7 +109,7 @@
     "weekday": "六",
     "slot": "12點",
     "check": "ok",
-    "ageH": 382.6,
+    "ageH": 393.3,
     "gone": true,
     "diag": {
      "day": "2026-11-30",
@@ -132,7 +132,7 @@
     "weekday": "四",
     "slot": "21點",
     "check": "ok",
-    "ageH": 421.2,
+    "ageH": 432.0,
     "gone": true,
     "diag": {
      "day": "2026-11-30",
@@ -155,7 +155,7 @@
     "weekday": "六",
     "slot": "12點",
     "check": "ok",
-    "ageH": 385.9,
+    "ageH": 396.7,
     "gone": true,
     "diag": {
      "day": "2026-11-30",
@@ -178,7 +178,7 @@
     "weekday": "五",
     "slot": "12點",
     "check": "ok",
-    "ageH": 407.0,
+    "ageH": 417.8,
     "gone": true,
     "diag": {
      "day": "2026-11-30",
@@ -201,7 +201,7 @@
     "weekday": "日",
     "slot": "12點",
     "check": "ok",
-    "ageH": 360.5,
+    "ageH": 371.3,
     "gone": true,
     "diag": {
      "day": "2026-11-30",
@@ -224,7 +224,7 @@
     "weekday": "日",
     "slot": "12點",
     "check": "ok",
-    "ageH": 360.6,
+    "ageH": 371.4,
     "gone": true,
     "diag": {
      "day": "2026-11-30",
@@ -247,7 +247,7 @@
     "weekday": "五",
     "slot": "18點",
     "check": "ok",
-    "ageH": 235.0,
+    "ageH": 245.7,
     "gone": true,
     "diag": {
      "day": "2026-11-30",
@@ -270,7 +270,7 @@
     "weekday": "六",
     "slot": "22點",
     "check": "ok",
-    "ageH": 206.0,
+    "ageH": 216.8,
     "gone": true,
     "diag": {
      "day": "2026-11-30",
@@ -293,7 +293,7 @@
     "weekday": "二",
     "slot": "18點",
     "check": "ok",
-    "ageH": 137.9,
+    "ageH": 148.7,
     "gone": true,
     "diag": {
      "day": "2026-11-30",
@@ -316,7 +316,7 @@
     "weekday": "三",
     "slot": "22點",
     "check": "ok",
-    "ageH": 109.7,
+    "ageH": 120.5,
     "gone": true,
     "diag": {
      "day": "2026-11-30",
@@ -339,7 +339,7 @@
     "weekday": "四",
     "slot": "2點",
     "check": "ok",
-    "ageH": 106.2,
+    "ageH": 117.0,
     "gone": true,
     "diag": {
      "day": "2026-11-30",
@@ -349,22 +349,6 @@
      "viewsOk": false,
      "viewsErr": "400 100/33 Unsupported get request. Object with ID '18161249641516458' does not exist, cannot be loaded due to missing permissions, or does not support this operation"
     }
-   },
-   {
-    "file": "2026-11-28b",
-    "title": "島民｜Bao 蒸籠賴床，被蒸氣噴起來站著睡",
-    "kind": "起床共鳴",
-    "score": 77,
-    "scoreVer": null,
-    "predView": null,
-    "experiment": null,
-    "postedTW": "11/28 16:28",
-    "weekday": "六",
-    "slot": "18點",
-    "check": "ok",
-    "ageH": 43.3,
-    "gone": false,
-    "diag": null
    }
   ],
   "posts": [
@@ -392,7 +376,7 @@
     "views7d": 97031,
     "late48": false,
     "actualBucket": "E",
-    "vsMedian": 39.92
+    "vsMedian": 40.58
    },
    {
     "file": "r20261030-1",
@@ -418,7 +402,7 @@
     "views7d": 25508,
     "late48": false,
     "actualBucket": "E",
-    "vsMedian": 11.6
+    "vsMedian": 11.8
    },
    {
     "file": "2026-11-22r",
@@ -441,10 +425,10 @@
     "shareRate": 0.0,
     "saveRate": 0.02,
     "snapAgeH": 49.3,
-    "views7d": null,
+    "views7d": 18826,
     "late48": false,
     "actualBucket": "E",
-    "vsMedian": 8.57
+    "vsMedian": 8.71
    },
    {
     "file": "2026-11-18c",
@@ -470,7 +454,7 @@
     "views7d": 11680,
     "late48": false,
     "actualBucket": "E",
-    "vsMedian": 5.3
+    "vsMedian": 5.39
    },
    {
     "file": "2026-11-11",
@@ -496,7 +480,7 @@
     "views7d": 11431,
     "late48": false,
     "actualBucket": "E",
-    "vsMedian": 5.15
+    "vsMedian": 5.24
    },
    {
     "file": "2026-11-14i",
@@ -522,7 +506,7 @@
     "views7d": 11226,
     "late48": false,
     "actualBucket": "E",
-    "vsMedian": 5.1
+    "vsMedian": 5.19
    },
    {
     "file": "r20261030-2",
@@ -548,7 +532,7 @@
     "views7d": 4398,
     "late48": false,
     "actualBucket": "E",
-    "vsMedian": 1.99
+    "vsMedian": 2.03
    },
    {
     "file": "2026-11-10p",
@@ -574,7 +558,7 @@
     "views7d": null,
     "late48": false,
     "actualBucket": "E",
-    "vsMedian": 1.4
+    "vsMedian": 1.42
    },
    {
     "file": "2026-11-15s",
@@ -600,7 +584,7 @@
     "views7d": null,
     "late48": false,
     "actualBucket": "D",
-    "vsMedian": 1.29
+    "vsMedian": 1.32
    },
    {
     "file": "r20261030-3",
@@ -626,7 +610,7 @@
     "views7d": 2494,
     "late48": false,
     "actualBucket": "D",
-    "vsMedian": 1.11
+    "vsMedian": 1.13
    },
    {
     "file": "2026-11-05-2",
@@ -652,7 +636,7 @@
     "views7d": 2493,
     "late48": false,
     "actualBucket": "D",
-    "vsMedian": 1.11
+    "vsMedian": 1.12
    },
    {
     "file": "2026-11-16c",
@@ -681,7 +665,7 @@
     "predHit": true,
     "predWithin1": true,
     "vsPred": 1.17,
-    "vsMedian": 1.06
+    "vsMedian": 1.08
    },
    {
     "file": "r20261030-4",
@@ -707,7 +691,7 @@
     "views7d": 2259,
     "late48": false,
     "actualBucket": "D",
-    "vsMedian": 1.02
+    "vsMedian": 1.04
    },
    {
     "file": "2026-11-06-3",
@@ -733,7 +717,7 @@
     "views7d": 2313,
     "late48": false,
     "actualBucket": "D",
-    "vsMedian": 1.02
+    "vsMedian": 1.03
    },
    {
     "file": "2026-11-10",
@@ -759,7 +743,7 @@
     "views7d": null,
     "late48": false,
     "actualBucket": "D",
-    "vsMedian": 1.0
+    "vsMedian": 1.02
    },
    {
     "file": "2026-11-17r",
@@ -785,7 +769,7 @@
     "views7d": 2123,
     "late48": false,
     "actualBucket": "D",
-    "vsMedian": 0.97
+    "vsMedian": 0.98
    },
    {
     "file": "2026-11-17b",
@@ -811,7 +795,7 @@
     "views7d": null,
     "late48": false,
     "actualBucket": "D",
-    "vsMedian": 0.95
+    "vsMedian": 0.97
    },
    {
     "file": "2026-11-18t",
@@ -837,7 +821,7 @@
     "views7d": null,
     "late48": false,
     "actualBucket": "D",
-    "vsMedian": 0.95
+    "vsMedian": 0.96
    },
    {
     "file": "2026-11-19r",
@@ -863,7 +847,7 @@
     "views7d": null,
     "late48": false,
     "actualBucket": "D",
-    "vsMedian": 0.87
+    "vsMedian": 0.89
    },
    {
     "file": "2026-11-08-2",
@@ -889,7 +873,7 @@
     "views7d": null,
     "late48": false,
     "actualBucket": "D",
-    "vsMedian": 0.87
+    "vsMedian": 0.88
    },
    {
     "file": "2026-11-21j",
@@ -915,7 +899,7 @@
     "views7d": null,
     "late48": false,
     "actualBucket": "D",
-    "vsMedian": 0.78
+    "vsMedian": 0.8
    },
    {
     "file": "2026-11-04",
@@ -941,7 +925,7 @@
     "views7d": null,
     "late48": false,
     "actualBucket": "D",
-    "vsMedian": 0.75
+    "vsMedian": 0.76
    },
    {
     "file": "2026-11-06-2",
@@ -967,7 +951,7 @@
     "views7d": null,
     "late48": false,
     "actualBucket": "D",
-    "vsMedian": 0.74
+    "vsMedian": 0.75
    },
    {
     "file": "2026-11-04-2",
@@ -1019,7 +1003,7 @@
     "views7d": null,
     "late48": false,
     "actualBucket": "C",
-    "vsMedian": 0.43
+    "vsMedian": 0.44
    },
    {
     "file": "2026-11-06",
@@ -1100,6 +1084,32 @@
     "vsMedian": 0.11
    },
    {
+    "file": "2026-11-28b",
+    "title": "島民｜Bao 蒸籠賴床，被蒸氣噴起來站著睡",
+    "kind": "起床共鳴",
+    "score": 77,
+    "scoreVer": null,
+    "predView": null,
+    "experiment": null,
+    "postedTW": "11/28 16:28",
+    "weekday": "六",
+    "slot": "18點",
+    "check": "ok",
+    "views48": 227,
+    "reach48": 167,
+    "avgWatchSec": 4.5,
+    "shares48": 0,
+    "saved48": 0,
+    "likes48": 0,
+    "shareRate": 0.0,
+    "saveRate": 0.0,
+    "snapAgeH": 54.0,
+    "views7d": null,
+    "late48": false,
+    "actualBucket": "B",
+    "vsMedian": 0.11
+   },
+   {
     "file": "2026-10-29",
     "title": "土狗的陣頭夢",
     "kind": "跳舞",
@@ -1127,48 +1137,48 @@
    }
   ],
   "views48": {
-   "median": 2190,
-   "mean": 7194,
+   "median": 2154,
+   "mean": 6962,
    "max": 87419,
    "min": 192
   },
-  "avgWatchSec": 8.1,
+  "avgWatchSec": 8.0,
   "outliers": [
    {
     "file": "2026-11-09b",
     "title": "珠珠吸管掉進水溝，排哥跳下去救",
     "kind": "感人救援",
-    "vsMedian": 39.92
+    "vsMedian": 40.58
    },
    {
     "file": "2026-11-11",
     "title": "天團看狗血鬧劇",
     "kind": "生活共鳴",
-    "vsMedian": 5.15
+    "vsMedian": 5.24
    },
    {
     "file": "2026-11-14i",
     "title": "超高霧淇淋塔",
     "kind": "巨大食物",
-    "vsMedian": 5.1
+    "vsMedian": 5.19
    },
    {
     "file": "2026-11-18c",
     "title": "天團被關進娃娃機",
     "kind": "互動選擇",
-    "vsMedian": 5.3
+    "vsMedian": 5.39
    },
    {
     "file": "2026-11-22r",
     "title": "龜兔賽跑，Eggbert 從斜坡滾下來反超",
     "kind": "寓言反轉",
-    "vsMedian": 8.57
+    "vsMedian": 8.71
    },
    {
     "file": "r20261030-1",
     "title": "珍珠寶寶滾進大雨裡",
     "kind": "感人救援",
-    "vsMedian": 11.6
+    "vsMedian": 11.8
    }
   ],
   "flops": [
@@ -1182,7 +1192,7 @@
     "file": "2026-10-30",
     "title": "黏土芒果寶寶",
     "kind": "跳舞",
-    "vsMedian": 0.43
+    "vsMedian": 0.44
    },
    {
     "file": "2026-10-31",
@@ -1201,6 +1211,12 @@
     "title": "島民｜Eggbert 泡滷汁溫泉，Bao 一跳進去就燙出來",
     "kind": "冬天時事反差",
     "vsMedian": 0.2
+   },
+   {
+    "file": "2026-11-28b",
+    "title": "島民｜Bao 蒸籠賴床，被蒸氣噴起來站著睡",
+    "kind": "起床共鳴",
+    "vsMedian": 0.11
    }
   ],
   "shareRateMedianPct": 0.0,
@@ -1277,6 +1293,11 @@
     "n": 1,
     "avg48": 247,
     "median48": 247
+   },
+   "起床共鳴": {
+    "n": 1,
+    "avg48": 227,
+    "median48": 227
    }
   },
   "bySlot": {
@@ -1315,15 +1336,15 @@
     "avg48": 1896,
     "median48": 1896
    },
-   "18點": {
-    "n": 2,
-    "avg48": 1764,
-    "median48": 1764
-   },
    "6點": {
     "n": 2,
     "avg48": 1256,
     "median48": 1256
+   },
+   "18點": {
+    "n": 3,
+    "avg48": 1252,
+    "median48": 1632
    }
   },
   "byExperiment": {
@@ -1333,8 +1354,8 @@
     "median48": 2332
    }
   },
-  "scoreVsViews_spearman": 0.1,
-  "avgWatchVsViews_spearman": 0.67,
+  "scoreVsViews_spearman": 0.14,
+  "avgWatchVsViews_spearman": 0.71,
   "prediction": {
    "n": 1,
    "hitPct": 100,
@@ -1407,7 +1428,7 @@
     "weekday": "日",
     "slot": "12點",
     "check": "ok",
-    "ageH": 360.6,
+    "ageH": 371.4,
     "gone": true,
     "diag": {
      "day": "2026-11-30",
@@ -1430,7 +1451,7 @@
     "weekday": "日",
     "slot": "12點",
     "check": "ok",
-    "ageH": 356.7,
+    "ageH": 367.5,
     "gone": true,
     "diag": {
      "day": "2026-11-30",
@@ -1453,7 +1474,7 @@
     "weekday": "日",
     "slot": "21點",
     "check": "ok",
-    "ageH": 349.7,
+    "ageH": 360.4,
     "gone": true,
     "diag": {
      "day": "2026-11-30",
@@ -1476,7 +1497,7 @@
     "weekday": "日",
     "slot": "23點",
     "check": "ok",
-    "ageH": 348.4,
+    "ageH": 359.2,
     "gone": true,
     "diag": {
      "day": "2026-11-30",
@@ -1499,7 +1520,7 @@
     "weekday": "二",
     "slot": "2點",
     "check": "ok",
-    "ageH": 322.8,
+    "ageH": 333.6,
     "gone": true,
     "diag": {
      "day": "2026-11-30",
@@ -1522,7 +1543,7 @@
     "weekday": "日",
     "slot": "18點",
     "check": "ok",
-    "ageH": 186.2,
+    "ageH": 197.0,
     "gone": true,
     "diag": {
      "day": "2026-11-30",
@@ -1545,7 +1566,7 @@
     "weekday": "日",
     "slot": "22點",
     "check": "ok",
-    "ageH": 182.0,
+    "ageH": 192.8,
     "gone": true,
     "diag": {
      "day": "2026-11-30",
@@ -1568,7 +1589,7 @@
     "weekday": "三",
     "slot": "10點",
     "check": "ok",
-    "ageH": 121.7,
+    "ageH": 132.5,
     "gone": true,
     "diag": {
      "day": "2026-11-30",
@@ -1591,7 +1612,7 @@
     "weekday": "日",
     "slot": "6點",
     "check": "ok",
-    "ageH": 28.8,
+    "ageH": 39.5,
     "gone": false,
     "diag": null
    }
@@ -1722,7 +1743,7 @@
     "shareRate": 0.07,
     "saveRate": 0.15,
     "snapAgeH": 48.8,
-    "views7d": null,
+    "views7d": 2041,
     "late48": false,
     "actualBucket": "D",
     "vsMedian": 1.4
