@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T13:40Z",
- "n": 57,
+ "generatedAt": "2026-12-01T04:15Z",
+ "n": 58,
  "slots": {
   "00": {
    "n": 3,
@@ -86,15 +86,16 @@
    ]
   },
   "11": {
-   "n": 3,
-   "reachMedian": 106,
+   "n": 4,
+   "reachMedian": 106.5,
    "sharesSum": 1,
    "savedSum": 2,
    "enough": true,
    "posts": [
     "1126a-flake",
     "1126b-thirdwheel",
-    "1126c-soaked"
+    "1126c-soaked",
+    "1129a-vinegar"
    ]
   },
   "12": {
