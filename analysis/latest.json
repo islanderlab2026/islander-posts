@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20 02:51",
+ "generatedAt": "2026-12-20 06:33",
  "note": "views48＝發後 48 小時快照（ageH 為實際小時數）；slot：11/16 起依 6 個測試時段（2／6／10／14／18／22 點）取最近者，之前依 12／18／21／23 點；vsPred＝實際÷預測級距中點",
  "main": {
   "n48": 30,
@@ -17,7 +17,7 @@
     "weekday": "日",
     "slot": "12點",
     "check": "ok",
-    "ageH": 998.3,
+    "ageH": 1002.0,
     "gone": true,
     "diag": {
      "day": "2026-12-19",
@@ -40,7 +40,7 @@
     "weekday": "五",
     "slot": "21點",
     "check": "unknown",
-    "ageH": 1036.9,
+    "ageH": 1040.6,
     "gone": true,
     "diag": {
      "day": "2026-12-19",
@@ -63,7 +63,7 @@
     "weekday": "四",
     "slot": "18點",
     "check": "ok",
-    "ageH": 1064.1,
+    "ageH": 1067.8,
     "gone": true,
     "diag": {
      "day": "2026-12-19",
@@ -86,7 +86,7 @@
     "weekday": "一",
     "slot": "12點",
     "check": "ok",
-    "ageH": 974.1,
+    "ageH": 977.8,
     "gone": true,
     "diag": {
      "day": "2026-12-19",
@@ -109,7 +109,7 @@
     "weekday": "六",
     "slot": "12點",
     "check": "ok",
-    "ageH": 853.7,
+    "ageH": 857.4,
     "gone": true,
     "diag": {
      "day": "2026-12-19",
@@ -132,7 +132,7 @@
     "weekday": "四",
     "slot": "21點",
     "check": "ok",
-    "ageH": 892.4,
+    "ageH": 896.1,
     "gone": true,
     "diag": {
      "day": "2026-12-19",
@@ -155,7 +155,7 @@
     "weekday": "六",
     "slot": "12點",
     "check": "ok",
-    "ageH": 857.0,
+    "ageH": 860.7,
     "gone": true,
     "diag": {
      "day": "2026-12-19",
@@ -178,7 +178,7 @@
     "weekday": "五",
     "slot": "12點",
     "check": "ok",
-    "ageH": 878.2,
+    "ageH": 881.9,
     "gone": true,
     "diag": {
      "day": "2026-12-19",
@@ -201,7 +201,7 @@
     "weekday": "日",
     "slot": "12點",
     "check": "ok",
-    "ageH": 831.7,
+    "ageH": 835.4,
     "gone": true,
     "diag": {
      "day": "2026-12-19",
@@ -224,7 +224,7 @@
     "weekday": "日",
     "slot": "12點",
     "check": "ok",
-    "ageH": 831.7,
+    "ageH": 835.4,
     "gone": true,
     "diag": {
      "day": "2026-12-19",
@@ -247,7 +247,7 @@
     "weekday": "五",
     "slot": "18點",
     "check": "ok",
-    "ageH": 706.1,
+    "ageH": 709.8,
     "gone": true,
     "diag": {
      "day": "2026-12-19",
@@ -270,7 +270,7 @@
     "weekday": "六",
     "slot": "22點",
     "check": "ok",
-    "ageH": 677.1,
+    "ageH": 680.8,
     "gone": true,
     "diag": {
      "day": "2026-12-19",
@@ -293,7 +293,7 @@
     "weekday": "二",
     "slot": "18點",
     "check": "ok",
-    "ageH": 609.0,
+    "ageH": 612.7,
     "gone": true,
     "diag": {
      "day": "2026-12-19",
@@ -316,7 +316,7 @@
     "weekday": "三",
     "slot": "22點",
     "check": "ok",
-    "ageH": 580.8,
+    "ageH": 584.5,
     "gone": true,
     "diag": {
      "day": "2026-12-19",
@@ -339,7 +339,7 @@
     "weekday": "四",
     "slot": "2點",
     "check": "ok",
-    "ageH": 577.3,
+    "ageH": 581.0,
     "gone": true,
     "diag": {
      "day": "2026-12-19",
@@ -1430,7 +1430,7 @@
     "weekday": "日",
     "slot": "12點",
     "check": "ok",
-    "ageH": 831.7,
+    "ageH": 835.4,
     "gone": true,
     "diag": {
      "day": "2026-12-19",
@@ -1453,7 +1453,7 @@
     "weekday": "日",
     "slot": "12點",
     "check": "ok",
-    "ageH": 827.9,
+    "ageH": 831.6,
     "gone": true,
     "diag": {
      "day": "2026-12-19",
@@ -1476,7 +1476,7 @@
     "weekday": "日",
     "slot": "21點",
     "check": "ok",
-    "ageH": 820.8,
+    "ageH": 824.5,
     "gone": true,
     "diag": {
      "day": "2026-12-19",
@@ -1499,7 +1499,7 @@
     "weekday": "日",
     "slot": "23點",
     "check": "ok",
-    "ageH": 819.5,
+    "ageH": 823.2,
     "gone": true,
     "diag": {
      "day": "2026-12-19",
@@ -1522,7 +1522,7 @@
     "weekday": "二",
     "slot": "2點",
     "check": "ok",
-    "ageH": 793.9,
+    "ageH": 797.6,
     "gone": true,
     "diag": {
      "day": "2026-12-19",
@@ -1545,7 +1545,7 @@
     "weekday": "日",
     "slot": "18點",
     "check": "ok",
-    "ageH": 657.4,
+    "ageH": 661.1,
     "gone": true,
     "diag": {
      "day": "2026-12-19",
@@ -1568,7 +1568,7 @@
     "weekday": "日",
     "slot": "22點",
     "check": "ok",
-    "ageH": 653.2,
+    "ageH": 656.8,
     "gone": true,
     "diag": {
      "day": "2026-12-19",
@@ -1591,7 +1591,7 @@
     "weekday": "三",
     "slot": "10點",
     "check": "ok",
-    "ageH": 592.8,
+    "ageH": 596.5,
     "gone": true,
     "diag": {
      "day": "2026-12-19",
