@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01 18:14",
+ "generatedAt": "2027-01-02 02:32",
  "note": "views48＝發後 48 小時快照（ageH 為實際小時數）；slot：11/16 起依 6 個測試時段（2／6／10／14／18／22 點）取最近者，之前依 12／18／21／23 點；vsPred＝實際÷預測級距中點",
  "main": {
   "n48": 30,
@@ -17,7 +17,7 @@
     "weekday": "日",
     "slot": "12點",
     "check": "ok",
-    "ageH": 1301.6,
+    "ageH": 1309.9,
     "gone": true,
     "diag": {
      "day": "2027-01-01",
@@ -40,7 +40,7 @@
     "weekday": "五",
     "slot": "21點",
     "check": "unknown",
-    "ageH": 1340.3,
+    "ageH": 1348.6,
     "gone": true,
     "diag": {
      "day": "2027-01-01",
@@ -63,7 +63,7 @@
     "weekday": "四",
     "slot": "18點",
     "check": "ok",
-    "ageH": 1367.5,
+    "ageH": 1375.8,
     "gone": true,
     "diag": {
      "day": "2027-01-01",
@@ -86,7 +86,7 @@
     "weekday": "一",
     "slot": "12點",
     "check": "ok",
-    "ageH": 1277.5,
+    "ageH": 1285.8,
     "gone": true,
     "diag": {
      "day": "2027-01-01",
@@ -109,7 +109,7 @@
     "weekday": "六",
     "slot": "12點",
     "check": "ok",
-    "ageH": 1157.1,
+    "ageH": 1165.4,
     "gone": true,
     "diag": {
      "day": "2027-01-01",
@@ -132,7 +132,7 @@
     "weekday": "四",
     "slot": "21點",
     "check": "ok",
-    "ageH": 1195.8,
+    "ageH": 1204.1,
     "gone": true,
     "diag": {
      "day": "2027-01-01",
@@ -155,7 +155,7 @@
     "weekday": "六",
     "slot": "12點",
     "check": "ok",
-    "ageH": 1160.4,
+    "ageH": 1168.7,
     "gone": true,
     "diag": {
      "day": "2027-01-01",
@@ -178,7 +178,7 @@
     "weekday": "五",
     "slot": "12點",
     "check": "ok",
-    "ageH": 1181.6,
+    "ageH": 1189.9,
     "gone": true,
     "diag": {
      "day": "2027-01-01",
@@ -201,7 +201,7 @@
     "weekday": "日",
     "slot": "12點",
     "check": "ok",
-    "ageH": 1135.0,
+    "ageH": 1143.3,
     "gone": true,
     "diag": {
      "day": "2027-01-01",
@@ -224,7 +224,7 @@
     "weekday": "日",
     "slot": "12點",
     "check": "ok",
-    "ageH": 1135.1,
+    "ageH": 1143.4,
     "gone": true,
     "diag": {
      "day": "2027-01-01",
@@ -247,7 +247,7 @@
     "weekday": "五",
     "slot": "18點",
     "check": "ok",
-    "ageH": 1009.5,
+    "ageH": 1017.8,
     "gone": true,
     "diag": {
      "day": "2027-01-01",
@@ -270,7 +270,7 @@
     "weekday": "六",
     "slot": "22點",
     "check": "ok",
-    "ageH": 980.5,
+    "ageH": 988.8,
     "gone": true,
     "diag": {
      "day": "2027-01-01",
@@ -293,7 +293,7 @@
     "weekday": "二",
     "slot": "18點",
     "check": "ok",
-    "ageH": 912.4,
+    "ageH": 920.7,
     "gone": true,
     "diag": {
      "day": "2027-01-01",
@@ -316,7 +316,7 @@
     "weekday": "三",
     "slot": "22點",
     "check": "ok",
-    "ageH": 884.2,
+    "ageH": 892.5,
     "gone": true,
     "diag": {
      "day": "2027-01-01",
@@ -339,7 +339,7 @@
     "weekday": "四",
     "slot": "2點",
     "check": "ok",
-    "ageH": 880.7,
+    "ageH": 889.0,
     "gone": true,
     "diag": {
      "day": "2027-01-01",
@@ -1368,19 +1368,18 @@
    }
   },
   "account": {
-   "date": "2027-01-01",
-   "followers": 102,
+   "date": "2027-01-02",
+   "followers": 103,
    "posts": 9,
-   "views7d": 7390,
-   "reach7d": 3927,
-   "accounts_engaged7d": 35,
+   "views7d": 7266,
+   "reach7d": 3968,
+   "accounts_engaged7d": 36,
    "profile_views7d": 3,
-   "total_interactions7d": 35,
+   "total_interactions7d": 37,
    "shares7d": 0,
    "follows_and_unfollows7d": null,
    "followers7dAgo": 102,
    "followersHistory": {
-    "2026-12-03": 104,
     "2026-12-04": 103,
     "2026-12-05": 104,
     "2026-12-06": 105,
@@ -1409,7 +1408,8 @@
     "2026-12-29": 102,
     "2026-12-30": 102,
     "2026-12-31": 102,
-    "2027-01-01": 102
+    "2027-01-01": 102,
+    "2027-01-02": 103
    }
   },
   "captionCheck": []
@@ -1430,7 +1430,7 @@
     "weekday": "日",
     "slot": "12點",
     "check": "ok",
-    "ageH": 1135.1,
+    "ageH": 1143.4,
     "gone": true,
     "diag": {
      "day": "2027-01-01",
@@ -1453,7 +1453,7 @@
     "weekday": "日",
     "slot": "12點",
     "check": "ok",
-    "ageH": 1131.3,
+    "ageH": 1139.6,
     "gone": true,
     "diag": {
      "day": "2027-01-01",
@@ -1476,7 +1476,7 @@
     "weekday": "日",
     "slot": "21點",
     "check": "ok",
-    "ageH": 1124.2,
+    "ageH": 1132.5,
     "gone": true,
     "diag": {
      "day": "2027-01-01",
@@ -1499,7 +1499,7 @@
     "weekday": "日",
     "slot": "23點",
     "check": "ok",
-    "ageH": 1122.9,
+    "ageH": 1131.2,
     "gone": true,
     "diag": {
      "day": "2027-01-01",
@@ -1522,7 +1522,7 @@
     "weekday": "二",
     "slot": "2點",
     "check": "ok",
-    "ageH": 1097.3,
+    "ageH": 1105.6,
     "gone": true,
     "diag": {
      "day": "2027-01-01",
@@ -1545,7 +1545,7 @@
     "weekday": "日",
     "slot": "18點",
     "check": "ok",
-    "ageH": 960.7,
+    "ageH": 969.0,
     "gone": true,
     "diag": {
      "day": "2027-01-01",
@@ -1568,7 +1568,7 @@
     "weekday": "日",
     "slot": "22點",
     "check": "ok",
-    "ageH": 956.5,
+    "ageH": 964.8,
     "gone": true,
     "diag": {
      "day": "2027-01-01",
@@ -1591,7 +1591,7 @@
     "weekday": "三",
     "slot": "10點",
     "check": "ok",
-    "ageH": 896.2,
+    "ageH": 904.5,
     "gone": true,
     "diag": {
      "day": "2027-01-01",
@@ -2391,19 +2391,18 @@
    }
   },
   "account": {
-   "date": "2027-01-01",
-   "followers": 638,
+   "date": "2027-01-02",
+   "followers": 635,
    "posts": 12,
-   "views7d": 4,
-   "reach7d": 3,
-   "accounts_engaged7d": 1,
-   "profile_views7d": 2,
-   "total_interactions7d": 1,
+   "views7d": 3,
+   "reach7d": 2,
+   "accounts_engaged7d": 0,
+   "profile_views7d": 1,
+   "total_interactions7d": 0,
    "shares7d": 0,
    "follows_and_unfollows7d": null,
-   "followers7dAgo": 649,
+   "followers7dAgo": 646,
    "followersHistory": {
-    "2026-12-03": 637,
     "2026-12-04": 653,
     "2026-12-05": 671,
     "2026-12-06": 677,
@@ -2432,7 +2431,8 @@
     "2026-12-29": 643,
     "2026-12-30": 641,
     "2026-12-31": 637,
-    "2027-01-01": 638
+    "2027-01-01": 638,
+    "2027-01-02": 635
    }
   },
   "captionCheck": []
